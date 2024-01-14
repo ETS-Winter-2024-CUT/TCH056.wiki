@@ -1,6 +1,6 @@
-# Debug on Visual Studio Code
-1. Create the file `.vscode/launch.json`
-2. Hit the **F5** key or in the navigation bar click **Run** > **Start Debugging**.
+# Debug sur Visual Studio Code
+1. Créez le fichier `.vscode/launch.json`.
+2. Appuyez sur la touche **F5** ou dans la barre de navigation cliquez sur **Exécuter** > **Démarrer le débogage**.
 
 ## Linux
 
