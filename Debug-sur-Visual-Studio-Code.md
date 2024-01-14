@@ -2,7 +2,7 @@
 1. Créez le fichier `.vscode/launch.json`.
 2. Appuyez sur la touche **F5** ou dans la barre de navigation cliquez sur *Exécuter*/**Run** > *Démarrer le débogage*/**Start Debugging**.
 
-Par défaut Visual Studio Code essayera d'utiliser Chrome, donc si vous utilisez un autre navigateur web il faudra le spécifier avec le mot clé `runtimeExecutable`.
+Par défaut Visual Studio Code essayera d'utiliser Chrome, donc si vous utilisez un autre navigateur web il faudra le spécifier avec le mot clé "`runtimeExecutable`".
 
 ## Linux
 
