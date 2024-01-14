@@ -1,6 +1,8 @@
-# Debug sur Visual Studio Code
+# Informations générale
 1. Créez le fichier `.vscode/launch.json`.
 2. Appuyez sur la touche **F5** ou dans la barre de navigation cliquez sur *Exécuter*/**Run** > *Démarrer le débogage*/**Start Debugging**.
+
+Par défaut Visual Studio Code essayera d'utiliser Chrome, donc si vous utilisez un autre navigateur web il faudra le spécifier.
 
 ## Linux
 
@@ -13,9 +15,13 @@
             "type": "chrome",
             "request": "launch",
             "name": "Open web page",
-            "file": "<Specify file path here>",
+            "file": "${file}",
             "runtimeExecutable": "/snap/brave/current/opt/brave.com/brave/brave"
         }
     ]
 }
 ```
+
+## MacOS
+
+## Windows
