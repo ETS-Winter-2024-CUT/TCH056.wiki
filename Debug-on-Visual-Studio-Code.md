@@ -1,10 +1,10 @@
 # Debug on Visual Studio Code
-
+1. Create the file `.vscode/launch.json`
+2. Hit the **F5** key or in the navigation bar click **Run** > **Start Debugging**.
 
 ## Linux
 
 ### Brave
-> .vscode/launch.json
 ```json
 {
     "version": "0.2.0",
