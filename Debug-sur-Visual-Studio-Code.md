@@ -14,7 +14,7 @@ Par défaut Visual Studio Code essayera d'utiliser Chrome, donc si vous utilisez
         {
             "type": "chrome",
             "request": "launch",
-            "name": "Open web page",
+            "name": "Open current web page",
             "file": "${file}",
             "runtimeExecutable": "/snap/brave/current/opt/brave.com/brave/brave"
         }
