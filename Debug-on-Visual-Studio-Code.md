@@ -1,5 +1,9 @@
-# Debug on Visual Studio Code on Linux using Brave Browser
+# Debug on Visual Studio Code
 
+
+## Linux
+
+### Brave
 > .vscode/launch.json
 ```json
 {
