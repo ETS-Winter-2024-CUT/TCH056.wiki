@@ -25,3 +25,19 @@ Par défaut Visual Studio Code essayera d'utiliser Chrome, donc si vous utilisez
 ## MacOS
 
 ## Windows
+
+### Brave
+```json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Open current web page",
+            "file": "${file}",
+            "runtimeExecutable": "C:/Program Files/BraveSoftware/Brave-Browser/Application/brave.exe"
+        }
+    ]
+}
+```
